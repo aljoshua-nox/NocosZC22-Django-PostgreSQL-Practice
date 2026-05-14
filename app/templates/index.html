@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trends in Application Development Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+    <style>
+        body, h1, h2, h3, h4, h5 {
+            font-family: "Raleway", sans-serif
+        }
+    </style>
+</head>
+<body class="w3-light-grey">
+
+    <!-- w3-content defines a container around the whole page content -->
+    <div class="w3-content" style="max-width:1400px">
+
+        <!-- Header -->
+        <header class="w3-container w3-center w3-padding-32">
+            <h1><b>Trends in Application Development Project</b></h1>
+            <p>DATABASE <span class="w3-tag">& BACKEND BASICS</span></p>
+        </header>
+
+        <!-- Grid -->
+        <div class="w3-row">
+
+            <!-- Project templates -->
+            <div class="w3-col l8 s12">
+
+                <!-- Title -->
+                <div class="w3-card-4 w3-margin w3-white">
+                    <div class="w3-container">
+                        <h3><b>Title Page:</b></h3>
+                        <h5>CSDC105_ZC22 - Database and Backend Integration Project <span class="w3-opacity">2026</span></h5>
+                    </div>
+                    <div class="w3-container">
+                        <p>
+                            <strong>Project Title:</strong> Django PostgreSQL Integration System<br>
+                            <strong>Team Members:</strong> Al Joshua M. Nocos - CSDC105_ZC22<br>
+                            <strong>Course:</strong> Trends in Application Development<br>
+                            <strong>Instructor:</strong> Ma. Theresa M. Aguilar
+                        </p>
+                    </div>
+                </div>
+                <hr>
+
+                <!-- Problem Statement -->
+                <div class="w3-card-4 w3-margin w3-white">
+                    <div class="w3-container">
+                        <h3><b>Problem Statement</b></h3>
+                        <h5>Database Integration Challenge <span class="w3-opacity">2026</span></h5>
+                    </div>
+                    <div class="w3-container">
+                        <p>
+                            Many web applications struggle with efficient database integration and backend management. 
+                            This project addresses the challenge of connecting Django framework with PostgreSQL database 
+                            to create a robust, scalable web application. The problem includes properly configuring database 
+                            connections, creating models that map to database tables, and displaying dynamic data from the 
+                            database on the frontend. This implementation demonstrates a working solution that allows for 
+                            CRUD operations through Django's admin panel while maintaining data persistence in PostgreSQL.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Database Members Display Section -->
+                <div class="w3-card-4 w3-margin w3-white">
+                    <div class="w3-container">
+                        <h3><b>Database Members</b></h3>
+                        <h5>PostgreSQL Records <span class="w3-opacity">2026</span></h5>
+                    </div>
+                    <div class="w3-container">
+                        {% for x in obj %}
+                        <div class="w3-panel w3-pale-green w3-border w3-round">
+                            <h4>{{ x.name }}</h4>
+                            <p>{{ x.description }}</p>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+
+            <!-- Introduction -->
+            <div class="w3-col l4">
+
+                <!-- About Card -->
+                <div class="w3-card w3-margin w3-margin-top">
+                    <div class="w3-container w3-white">
+                        <h4><b>Current Work & Next Step</b></h4>
+                        <p>
+                            <strong>Current Progress:</strong> Successfully integrated Django with PostgreSQL database. 
+                            The application now has a functioning Member model that stores data in PostgreSQL tables. 
+                            Admin panel is configured for data management, and the frontend displays dynamic content from the database.
+                            <br><br>
+                            <strong>Next Steps:</strong> 
+                            <br>1. Add user authentication and permissions
+                            <br>2. Implement search and filter functionality
+                            <br>3. Create forms for adding members from frontend
+                            <br>4. Add edit and delete features
+                            <br>5. Deploy the application to a cloud platform
+                        </p>
+                    </div>
+                </div>
+                <hr>
+
+                <!-- Features -->
+                <div class="w3-card w3-margin">
+                    <div class="w3-container w3-padding">
+                        <h4>Features</h4>
+                    </div>
+                    <ul class="w3-ul w3-hoverable w3-white">
+                        <li class="w3-padding-16">
+                            <span class="w3-large">Feature1</span><br>
+                            <span>Administrator Module</span>
+                        </li>
+                        <li class="w3-padding-16">
+                            <span class="w3-large">Feature2</span><br>
+                            <span>PostgreSQL Integration</span>
+                        </li>
+                        <li class="w3-padding-16">
+                            <span class="w3-large">Feature3</span><br>
+                            <span>Dynamic Data Display</span>
+                        </li>
+                        <li class="w3-padding-16 w3-hide-medium w3-hide-small">
+                            <span class="w3-large">Feature4</span><br>
+                            <span>Admin Interface</span>
+                        </li>
+                    </ul>
+                </div>
+                <hr>
+
+                <!-- Labels / tags -->
+                <div class="w3-card w3-margin">
+                    <div class="w3-container w3-padding">
+                        <h4>Tags</h4>
+                    </div>
+                    <div class="w3-container w3-white">
+                        <p>
+                            <span class="w3-tag w3-black w3-margin-bottom">Django</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">PostgreSQL</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Python</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Database</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Backend</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">ORM</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Django ORM</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">SQL</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Web Development</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Python Web</span>
+                            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">PgAdmin</span>
+                        </p>
+                    </div>
+                </div>
+                <!-- END Introduction Menu -->
+            </div>
+            <!-- END GRID -->
+        </div>
+        <br>
+        <!-- END w3-content -->
+    </div>
+
+    <!-- Footer -->
+    <footer class="w3-container w3-dark-grey w3-padding-32 w3-margin-top">
+        <p>Copyright 2026 <a href="#">CSDC105_ZC22 - Al Joshua M. Nocos</a></p>
+    </footer>
+
+</body>
+</html>

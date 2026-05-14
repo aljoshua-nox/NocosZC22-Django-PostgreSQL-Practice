@@ -13,13 +13,13 @@ This is a Django practice project from M5 Lesson 1-2: Database and Backend Basic
 ## Screenshots
 
 ### Homepage
-![home](screenshot/home.jpeg)
+![home](screenshots/home.jpeg)
 
 ### Admin Panel
-![admin](screenshot/admin.jpeg)
+![admin](screenshots/admin.jpeg)
 
 ### Members List
-![members](screenshot/members.jpeg)
+![members](screenshots/members.jpeg)
 
 ## Prerequisites
 
